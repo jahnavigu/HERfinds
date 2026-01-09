@@ -1,0 +1,43 @@
+body{
+    background-color: #fdc1b4;
+    font-family: "Comfortaa";
+}
+.about{
+    background-color: #ffedd1;
+    text-align: center;
+    margin: 20px 550px;
+    padding: 15px;
+    border-radius: 50px;
+}
+.text{
+    text-align: center;
+    font-size: 20px;
+    color: #72b0ab;
+    line-height: 1.5;
+}
+.author-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+.authors {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 50px;
+    text-decoration: none;
+}
+
+.authors img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+.authors a{
+    text-decoration: none;
+    color: #2d3d2f;
+    font-weight: bold;
+    font-size: 18px;
+}

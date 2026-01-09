@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.headercontent span{
+    font-size: 20px;
+}
+body{
+    background-image: url("htmlproject1.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.header{
+    background-color: rgb(232, 162, 0);
+    border-radius: 150px;
+    margin: 40px 100px;
+    border: 2px solid rgb(150, 75, 0);
+    box-shadow: 0 12px 0px rgba(0, 0, 0, 0.1);
+}
+.container{
+    max-width: 1300px;
+    margin: auto;
+    padding:0px 20px;
+}
+.navbar{
+    display:flex;
+    align-items: center;
+    padding: 25px;
+    justify-content: flex-end;
+    gap: 20px;
+}
+.navbar a:first-child img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    box-shadow: 0 12px 0px rgba(0, 0, 0, 0.1);
+}
+.navbar img{
+    width: 45px;
+    height: 45px;
+    border-radius: 40%;
+    font-style: bold;
+}
+.navbar a:hover {
+    transform: scale(1.1);
+    font-style: bold;
+    color: #5a3500;
+}
+h1{
+    font-family: "Playwrite AU QLD";
+    color: #fff8e1;
+    font-size: 50px;
+    text-align: center;
+    text-shadow: #4b2e01 2px 5px 3px;
+}
+p{
+    padding-top: 1px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    padding-bottom: 25px;
+    font-size: 15px;
+}
+.headercontent {
+    text-align: center;
+    padding-bottom: 50px;
+}
+.btn {
+    color: white;
+    background-color: rgb(150, 75, 0);
+    border-radius: 30px;
+    padding: 10px 20px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: Tahoma, sans-serif;
+}
+.btn:hover {
+    background-color: rgb(120, 50, 0);
+    transform: scale(1.02);
+}
+.content{
+    background-color: rgb(150, 75, 0);
+    border-radius: 60px;
+    padding: 10px 10px;
+    text-align: center;
+    font-size: 25px;
+    color: #fff4ce;
+    margin: 20px 150px;
+}
+.store{
+    background-color: rgb(181, 138, 87);
+    padding-left: 80px;
+    padding-right: 80px;
+    margin-left: 200px;
+    margin-right: 200px;
+    border-radius: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.store a{
+    display: inline-block;
+    text-decoration: none;
+    color: #4b2e01;
+    font-weight: bold;
+    font-size: 19px;
+    margin: 20px 0;
+    text-align: center;
+    border-radius: 15px;
+}
+.store a img{
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    transition: transform 0.5s;
+}
+.store a img:hover{
+    transform: translateY(-5px);
+    box-shadow: #5a3500 0px 5px 5px;
+}
+.store a:hover{
+    transform: translateY(-5px);
+    box-shadow: #5a3500 0px 5px 5px;
+}
+.store s{
+    color: rgb(226, 226, 226);
+    font-size: 15px;
+}
+.info{
+    background-color: rgb(150, 75, 0);
+    border-radius: 50px;
+    color: #fff4ce;
+    margin: 30px;
+    padding: 0 20px;
+}
+.info h2{
+    text-align: center;
+    padding: 20px;
+    font-family: "Playwrite Australia QLD";
+    font-size: 35px;
+}
+.info p{
+    font-size: 15px;
+    text-align: center;
+    color: #fff4ce;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.footer img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
